@@ -2,18 +2,25 @@
 
 1.
 
-* Task: Creating GitHub repository for SWE573
+* Task: Set up a GitHub project repository for SWE573
 * Duration: 15 Minutes
 * Type of work: Installation 
 
 2.
 
-* Task: Learned Git  
+* Task: Learned Git and prepared a documentation
 * Duration: 240 Minutes
 * Type of work: Task
 
 3.
 
-* Task: 
-* Duration:
-* Type of work:
+* Task: Performed basic research on how wikidata works.
+* Duration: 60 Minutes
+* Type of work: Task
+
+4.
+
+* Task: Created source documentation for usage of Git
+* Duration: 60 Minutes
+* Type of work: Task
+
