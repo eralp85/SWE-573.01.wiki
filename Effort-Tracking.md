@@ -24,3 +24,22 @@
 * Duration: 60 Minutes
 * Type of work: Task
 
+# 2nd Week
+
+1.
+
+* Task: 
+* Duration: 
+* Type of work: 
+
+2.
+
+* Task: 
+* Duration: 
+* Type of work: 
+
+3.
+
+* Task: 
+* Duration: 
+* Type of work: 
