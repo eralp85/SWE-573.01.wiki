@@ -30,7 +30,7 @@
 * Duration: 60 Minutes
 * Type of work: Task 
 
-# 2nd Week
+# 2nd WEEK
 
 1.
 
