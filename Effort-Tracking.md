@@ -24,6 +24,12 @@
 * Duration: 60 Minutes
 * Type of work: Task
 
+5.
+
+* Task: Learned Queries on Wikidata
+* Duration: 60 Minutes
+* Type of work: Task 
+
 # 2nd Week
 
 1.
