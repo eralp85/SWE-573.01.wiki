@@ -22,7 +22,7 @@ The data presented in WIKIDATA is linked and each piece of data has a unique ide
 
 WikiData has a query service for researching and visualization. It is possible to upload or download datasets. Moreover, it allows users to collaborate and share data with each other. It can be accessed via "https://query.wikidata.org/" and uses SPARKLE query language (SPARRQL).
 
-# REFERANCES
+# REFERENCES
 
 
 1- Wikimedia Fountation, Querying Wikidata with SPARQL for Absolute Beginners, 2018, https://www.youtube.com/watch?v=kJph4q0Im98
