@@ -5,7 +5,6 @@ This Wiki pages examines the WikiData.
 It contains;
 
 - An Introduction to WikiData
-- Python Code for making Query
 - References
 
 ***
