@@ -26,3 +26,8 @@ WikiData has a query service for researching and visualization. It is possible t
 # PYTHON CODE FOR MAKING QUERIES
 
 # REFERANCES
+
+
+1- Wikimedia Fountation, Querying Wikidata with SPARQL for Absolute Beginners, 2018, https://www.youtube.com/watch?v=kJph4q0Im98
+
+2- 
