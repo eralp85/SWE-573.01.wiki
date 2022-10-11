@@ -21,9 +21,7 @@ Furthermore, there are **STATEMENTS**, which explains the features of an item an
 
 The data presented in WIKIDATA is linked and each piece of data has a unique identifier called ***Q NUMBER***.
 
-WikiData has a query service for researching and visualization. It is possible to upload or download datasets. Moreover, it allows users to collaborate and share data with each other.  
-
-# PYTHON CODE FOR MAKING QUERIES
+WikiData has a query service for researching and visualization. It is possible to upload or download datasets. Moreover, it allows users to collaborate and share data with each other. It can be accessed via "https://query.wikidata.org/" and uses SPARKLE query language (SPARRQL).
 
 # REFERANCES
 
