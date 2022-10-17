@@ -34,18 +34,39 @@
 
 1.
 
-* Task: 
-* Duration: 
-* Type of work: 
+* Task: Preparing Use Case Scenario
+* Duration: 60 Minutes
+* Type of work: Task
 
 2.
 
-* Task: 
-* Duration: 
-* Type of work: 
+* Task: Preparing Elicitation Questions 
+* Duration: 60 Minutes
+* Type of work: Task
 
 3.
 
-* Task: 
-* Duration: 
-* Type of work: 
+* Task: Preparing Draft Requirements
+* Duration: 60 Minutes
+* Type of work: Task 
+
+
+# 3rd WEEK
+
+1.
+
+* Task:
+* Duration:
+* Type of work:
+
+2.
+
+* Task:
+* Duration:
+* Type of work:
+
+3.
+
+* Task:
+* Duration:
+* Type of work:
