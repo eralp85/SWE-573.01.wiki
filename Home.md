@@ -1,3 +1,10 @@
-# Welcome to the SWE-573.01 wiki!
+**Welcome to the SWE-573.01 Wiki Pages!** 
 
-These Wiki Pages keep the useful research and analysis documentation for web-based project that aims to aggregate users' collected information on their social media and interactive media journey.  
+It will give information about what has been done, why it has done, when has been done about SWE573 course given in Boğaziçi University Fall Semester in 2022.
+
+The Wiki Pages will provide the useful research and analysis documentation for web-based project that aims to aggregate users' collected information on their social media and interactive media journey.
+
+This page is created by Eralp Unver @eralpunver85 under supervision of [Suzan Uskudarli](https://github.com/uskudarli)
+
+
+********
